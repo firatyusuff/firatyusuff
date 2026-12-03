@@ -6,7 +6,7 @@
 
 \<h2 align="center">👋 Welcome to my profile\</h2>
 
-\<p align="center">   \<b>Automotive · Tech · Games\</b> \</p>
+\<p align="center">   \<b>Gaming enthusiast | Automotive enthusiast | Tech lover\</b> \</p>
 
 \<p align="center">   I enjoy gaming, automotive culture and exploring technology.   \<br>   Welcome to my corner of GitHub. \</p>
 
@@ -24,11 +24,9 @@
 
 ---
 
-## 🎮 Currently Playing
+## 🎮 Games I Play
 
-<p align="center">
-  <img src="https://lanyard.cnrad.dev/api/1519415556606787704?theme=dark&bg=0D1117&borderRadius=12px&showDisplayName=true&hideDiscrim=true" />
-</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/Euro_Truck_Simulator_2-Driving-FF3030?style=flat-square](https://img.shields.io/badge/Euro_Truck_Simulator_2-Driving-FF3030?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Assetto_Corsa-Racing-FF3030?style=flat-square](https://img.shields.io/badge/Assetto_Corsa-Racing-FF3030?style=flat-square)" />   \<img src="[https://img.shields.io/badge/American_Truck_Simulator-Trucking-FF3030?style=flat-square](https://img.shields.io/badge/American_Truck_Simulator-Trucking-FF3030?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Battlefield_1-FPS-FF3030?style=flat-square](https://img.shields.io/badge/Battlefield_1-FPS-FF3030?style=flat-square)" /> \</p>
 
 ---
 
