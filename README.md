@@ -10,20 +10,7 @@
   Welcome to my corner of GitHub.
 </p>
 
-<p align="center">
-  <a href="https://github.com/firatyusuff">
-    <img src="https://img.shields.io/badge/GitHub-Profile-17191D?style=for-the-badge&logo=github&logoColor=C49A70" />
-  </a>
-  <a href="https://steamcommunity.com/id/bexyofficial/">
-    <img src="https://img.shields.io/badge/Steam-Profile-80583D?style=for-the-badge&logo=steam&logoColor=white" />
-  </a>
-  <a href="https://discord.com/users/1519415556606787704">
-    <img src="https://img.shields.io/badge/Discord-Profile-493023?style=for-the-badge&logo=discord&logoColor=C49A70" />
-  </a>
-  <a href="https://www.youtube.com/@bexyofficial">
-    <img src="https://img.shields.io/badge/YouTube-Channel-80583D?style=for-the-badge&logo=youtube&logoColor=white" />
-  </a>
-</p>
+<p align="center">   <a href="https://github.com/firatyusuff">     <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" />   </a>   <a href="https://steamcommunity.com/id/bexyofficial/">     <img src="https://img.shields.io/badge/Steam-Profile-1b2838?style=for-the-badge&logo=steam&logoColor=white" />   </a>   <a href="https://discord.com/users/YOUR_DISCORD_USER_ID">     <img src="https://img.shields.io/badge/Discord-Profile-5865F2?style=for-the-badge&logo=discord&logoColor=white" />   </a> </p>
 
 ---
 
@@ -75,10 +62,6 @@
 </p>
 
 ---
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:80583D,50:493023,100:0D0F12&height=100&section=footer" width="100%" />
-</p>
 
 <p align="center">
   <sub>© yusuffirat | Built with passion.</sub>
