@@ -38,7 +38,7 @@
 
 <p align="center">
   <a href="https://steamcommunity.com/id/bexyofficial/">
-    <img src="https://steam-widget.com/widget/img?id=bexyofficial&gameList=RECENT_GAMES&gameListSize=4&style=MIDNIGHT&width=900" width="90%" />
+    <img src="https://steam-widget.com/widget/img?id=bexyofficial&gameList=RECENT_GAMES&gameListSize=4&style=SUNSET&width=900" width="90%" />
   </a>
 </p>
 
