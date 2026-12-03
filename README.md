@@ -57,7 +57,9 @@
 
 <h2 align="center">Statistics</h2>
 
-<p align="center">   <img height="165" src="https://github-readme-stats.vercel.app/api?username=firatyusuff&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF3030&icon_color=FF3030&text_color=FFFFFF&rank_icon=github" />   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=firatyusuff&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF3030&text_color=FFFFFF" /> </p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=firatyusuff&theme=dark&hide_border=true&background=0D0F12&ring=C49A70&fire=80583D&currStreakLabel=C49A70&sideLabels=C49A70&currStreakNum=E8DCCF&sideNums=E8DCCF&dates=9B8878" width="90%" />
+</p>
 
 ---
 
