@@ -1,19 +1,12 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0F12,50:493023,100:80583D&height=210&section=header&text=YUSUF%20FIRAT&fontSize=52&fontColor=ffffff&fontAlignY=35&desc=AUTOMOTIVE%20%7C%20GAMING%20%7C%20TECH&descAlignY=55&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0F12,50:493023,100:80583D&height=210&section=header&text=YUSUF%20FIRAT&fontSize=52&fontColor=ffffff&fontAlignY=35&desc=Automotives%20%7C%20Games%20%7C%20Tech&descAlignY=55&descSize=16" width="100%" />
 
 </div>
 
-<h2 align="center">👋 Welcome to my profile</h2>
 
 <p align="center">
-  <b>Tech · Automotive · Games</b>
-</p>
-
-<p align="center">
-  I enjoy gaming, automotive culture and exploring technology.
-  <br>
   Welcome to my corner of GitHub.
 </p>
 
@@ -34,7 +27,7 @@
 
 ---
 
-<h2 align="center">🎮 Steam Collection</h2>
+<h2 align="center">Steam</h2>
 
 <p align="center">
   <a href="https://steamcommunity.com/id/bexyofficial/">
@@ -44,7 +37,7 @@
 
 ---
 
-<h2 align="center">💬 Discord Presence</h2>
+<h2 align="center">Discord</h2>
 
 <p align="center">
   <a href="https://discord.com/users/1519415556606787704">
@@ -60,7 +53,7 @@
 
 ---
 
-<h2 align="center">▶ YouTube</h2>
+<h2 align="center">YouTube</h2>
 
 <p align="center">
   <a href="https://www.youtube.com/@bexyofficial">
@@ -75,7 +68,7 @@
 
 ---
 
-<h2 align="center">📊 GitHub Statistics</h2>
+<h2 align="center">Statistics</h2>
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=firatyusuff&show_icons=true&hide_border=true&bg_color=0D0F12&title_color=C49A70&icon_color=80583D&text_color=E8DCCF&rank_icon=github" />
@@ -93,5 +86,5 @@
 </p>
 
 <p align="center">
-  <sub>© YUSUFFIRAT | Built with passion.</sub>
+  <sub>© yusuffirat | Built with passion.</sub>
 </p>
