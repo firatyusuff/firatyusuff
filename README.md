@@ -44,19 +44,7 @@
 
 ---
 
-<h2 align="center">💬 Discord Presence</h2>
-
-<p align="center">
-  <a href="https://discord.com/users/1519415556606787704">
-    <img src="https://lanyard.cnrad.dev/api/1519415556606787704?theme=dark&bg=17191D&borderRadius=16px&showDisplayName=true&hideDiscrim=true" width="90%" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://discord.com/users/1519415556606787704">
-    <img src="https://img.shields.io/badge/ADD%20ME%20ON-DISCORD-80583D?style=for-the-badge&logo=discord&logoColor=white" />
-  </a>
-</p>
+[![Discord Presence](https://lanyard.cnrad.dev/api/1519415556606787704)](https://discord.com/users/1519415556606787704)  
 
 ---
 
