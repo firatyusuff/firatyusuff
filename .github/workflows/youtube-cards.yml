@@ -1,0 +1,28 @@
+
+name: YouTube Cards
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
+    steps:
+      - name: Update YouTube Cards
+        uses: DenverCoder1/github-readme-youtube-cards@main
+        with:
+          channel_id: UCqKHlqfF_9THRQNnK9djr4g
+          comment_tag_name: YOUTUBE-CARDS
+          max_videos: 4
+          card_width: 250
+          border_radius: 10
+          background_color: "#17191D"
+          title_color: "#E8DCCF"
+          stats_color: "#A7ADB5"
+          lang: en
