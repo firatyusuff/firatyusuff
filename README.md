@@ -6,7 +6,7 @@
 </div>
 
 
-<p align="center">
+<h2 align="center">
   Welcome to my corner of GitHub.
 </p>
 
