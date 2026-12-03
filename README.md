@@ -69,6 +69,8 @@
 </p>
 
 <!-- BEGIN YOUTUBE-CARDS -->
+[![İlk Konvoy Buluşmamızda Neler Yaşandı?](https://ytcards.demolab.com/?id=fAEHM6Cz6hw&title=%C4%B0lk+Konvoy+Bulu%C5%9Fmam%C4%B1zda+Neler+Ya%C5%9Fand%C4%B1%3F&lang=en&timestamp=1708185078&background_color=%2317191D&title_color=%23E8DCCF&stats_color=%23A7ADB5&max_title_lines=1&width=250&border_radius=10 "İlk Konvoy Buluşmamızda Neler Yaşandı?")](https://www.youtube.com/watch?v=fAEHM6Cz6hw)
+[![Tren? 🤔 #shorts](https://ytcards.demolab.com/?id=3GXsnb7riOM&title=Tren%3F+%F0%9F%A4%94+%23shorts&lang=en&timestamp=1708086843&background_color=%2317191D&title_color=%23E8DCCF&stats_color=%23A7ADB5&max_title_lines=1&width=250&border_radius=10 "Tren? 🤔 #shorts")](https://www.youtube.com/shorts/3GXsnb7riOM)
 <!-- END YOUTUBE-CARDS -->
 
 ---
