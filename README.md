@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0F12,50:493023,100:80583D&height=210&section=header&text=YUSUF%20FIRAT&fontSize=52&fontColor=ffffff&fontAlignY=35&desc=Automotives%20%7C%20Games%20%7C%20Tech&descAlignY=55&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0F12,50:493023,100:80583D&height=210&section=header&text=Yusuf%20Fırat&fontSize=52&fontColor=ffffff&fontAlignY=35&desc=Automotives%20%7C%20Games%20%7C%20Tech&descAlignY=55&descSize=16" width="100%" />
 
 </div>
 
