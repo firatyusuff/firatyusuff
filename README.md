@@ -1,4 +1,3 @@
-html
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,50:263A9C,100:566FFF&height=210&section=header&text=YUSUF%20FIRAT&fontSize=52&fontColor=ffffff&fontAlignY=35&desc=AUTOMOTIVE%20%7C%20GAMING%20%7C%20TECH&descAlignY=55&descSize=16" width="100%" />
@@ -8,7 +7,7 @@ html
 <h2 align="center">👋 Welcome to my profile</h2>
 
 <p align="center">
-  <b>Gaming enthusiast | Automotive enthusiast | Tech lover</b>
+  <b>**Tech · Automotive · Games**</b>
 </p>
 
 <p align="center">
@@ -31,7 +30,7 @@ html
 
 ---
 
-## 🎮 Currently Playing
+##
 
 <p align="center">
   <a href="https://discord.com/users/1519415556606787704">
@@ -41,7 +40,7 @@ html
 
 ---
 
-## 📊 GitHub Statistics
+##
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=firatyusuff&show_icons=true&hide_border=true&bg_color=0D1117&title_color=566FFF&icon_color=566FFF&text_color=FFFFFF&rank_icon=github" />
